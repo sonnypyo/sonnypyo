@@ -2,19 +2,21 @@
 
 [English](README.md)
 
-AI 도구의 응답과 비용, 배포 파일, XR 세션을 개발자가 직접 검증할 수 있게 만듭니다. 다섯 데모 모두 로그인 없이 열 수 있습니다.
+AI 도구의 응답과 비용, 배포 파일, XR 세션을 검증하는 도구를 만듭니다. 아래 데모는 모두 로그인 없이 실행할 수 있습니다.
+
+**처음 오셨다면** [MCP Inspector Kit](https://sonnypyo.github.io/mcp-inspector-kit/)에서 **Wrong status**를 눌러 보세요. 중복 입력을 잘못 승인한 응답을 어떤 검사가 찾아냈는지 바로 볼 수 있습니다.
 
 ## [MCP Inspector Kit](https://github.com/sonnypyo/mcp-inspector-kit)
 
-**Wrong status**를 누르면 중복 입력을 거절해야 하는 도구가 성공을 반환한 상황을 재현합니다. JSON 검사 파일은 로컬 MCP 서버에도 그대로 쓸 수 있습니다.
+JSON으로 기대하는 동작을 적고 저장된 응답을 검사합니다. 같은 검사 파일을 로컬 MCP 서버에도 쓸 수 있습니다.
 
 [**데모 열기**](https://sonnypyo.github.io/mcp-inspector-kit/) · [설치](https://github.com/sonnypyo/mcp-inspector-kit#install) · [검사 번호 맞추기](https://github.com/sonnypyo/mcp-inspector-kit/issues/1) · [한국어 안내](https://github.com/sonnypyo/mcp-inspector-kit/blob/main/README.ko.md)
 
-## [Agent Cost Replay](https://github.com/sonnypyo/agent-cost-replay)
+## [Release Rehearsal](https://github.com/sonnypyo/release-rehearsal)
 
-같은 사용량에 두 요금표를 적용합니다. Codex 예제에서 대안의 **Cache read** 단가를 2.00으로 바꾸면 어느 쪽이 저렴한지 뒤집힙니다. 사용량과 가격은 가상 예시입니다.
+로그인 없이 설치되는지 확인합니다. 실제 배포 결과와 **Example · bad checksum**을 비교하면 체크섬이 맞지 않을 때 검사가 멈추는 지점을 볼 수 있습니다.
 
-[**데모 열기**](https://sonnypyo.github.io/agent-cost-replay/) · [설치](https://github.com/sonnypyo/agent-cost-replay#install) · [항목별 비용 차이 표시](https://github.com/sonnypyo/agent-cost-replay/issues/1) · [한국어 안내](https://github.com/sonnypyo/agent-cost-replay/blob/main/README.ko.md)
+[**데모 열기**](https://sonnypyo.github.io/release-rehearsal/) · [설치](https://github.com/sonnypyo/release-rehearsal#check-a-release) · [Aflah210님의 체크섬 처리 개선](https://github.com/sonnypyo/release-rehearsal/pull/2) · [한국어 안내](https://github.com/sonnypyo/release-rehearsal/blob/main/README.ko.md)
 
 ## [Can I Glass?](https://github.com/sonnypyo/caniglass)
 
@@ -22,11 +24,11 @@ AI 도구의 응답과 비용, 배포 파일, XR 세션을 개발자가 직접 �
 
 [**데모 열기**](https://sonnypyo.github.io/caniglass/lab/) · [설치](https://github.com/sonnypyo/caniglass#sdk-and-mcp-server) · [출처와 기기 확인](https://github.com/sonnypyo/caniglass/blob/main/CONTRIBUTING.md#focused-first-tasks) · [한국어 안내](https://github.com/sonnypyo/caniglass/blob/main/README.ko.md)
 
-## [Release Rehearsal](https://github.com/sonnypyo/release-rehearsal)
+## [Agent Cost Replay](https://github.com/sonnypyo/agent-cost-replay)
 
-로그인 없이 설치되는지 확인합니다. 실제 배포 결과와 **Example · bad checksum**을 비교하면 체크섬이 맞지 않을 때 검사가 멈추는 지점을 볼 수 있습니다.
+같은 사용량에 두 요금표를 적용합니다. Codex 예제에서 대안의 **Cache read** 단가를 2.00으로 바꾸면 어느 쪽이 저렴한지 뒤집힙니다. 사용량과 가격은 가상 예시입니다.
 
-[**데모 열기**](https://sonnypyo.github.io/release-rehearsal/) · [설치](https://github.com/sonnypyo/release-rehearsal#check-a-release) · [체크섬 파일명 처리](https://github.com/sonnypyo/release-rehearsal/issues/1) · [한국어 안내](https://github.com/sonnypyo/release-rehearsal/blob/main/README.ko.md)
+[**데모 열기**](https://sonnypyo.github.io/agent-cost-replay/) · [설치](https://github.com/sonnypyo/agent-cost-replay#install) · [항목별 비용 차이 표시](https://github.com/sonnypyo/agent-cost-replay/issues/1) · [한국어 안내](https://github.com/sonnypyo/agent-cost-replay/blob/main/README.ko.md)
 
 ## [XR Session Lab](https://github.com/sonnypyo/xr-session-lab)
 

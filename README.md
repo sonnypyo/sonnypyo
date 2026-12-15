@@ -1,18 +1,22 @@
 # sonnypyo
 
-I build tools for checking AI agent behavior, release installs and XR sessions. Try any of these five projects in a browser without an account. [한국어](README.ko.md)
+[한국어](README.ko.md)
+
+I build open-source tools for testing AI agents, checking release installs and reproducing XR bugs. All five demos run in your browser without an account.
+
+**Start here** · Open [MCP Inspector Kit](https://sonnypyo.github.io/mcp-inspector-kit/) and choose **Wrong status**. See which check catches a tool that accepts a duplicate entry.
 
 ## [MCP Inspector Kit](https://github.com/sonnypyo/mcp-inspector-kit)
 
-Can a tool pass a schema check and still give the wrong answer? Choose **Wrong status** to catch a tool that accepts duplicate input.
+Write a JSON test case, replay a saved response, then run the same checks against a local MCP server.
 
 [**Try the demo**](https://sonnypyo.github.io/mcp-inspector-kit/) · [Install](https://github.com/sonnypyo/mcp-inspector-kit#install) · [Match assertion numbers](https://github.com/sonnypyo/mcp-inspector-kit/issues/1)
 
-## [Agent Cost Replay](https://github.com/sonnypyo/agent-cost-replay)
+## [Release Rehearsal](https://github.com/sonnypyo/release-rehearsal)
 
-Keep the token counts fixed and compare two price sheets. In the Codex sample, set the alternative **Cache read** rate to 2.00 to reverse the result. Prices are illustrative.
+Would a fresh install work without a maintainer account? Inspect a real GitHub release, then switch to **Example · bad checksum** to see where the check stops.
 
-[**Try the demo**](https://sonnypyo.github.io/agent-cost-replay/) · [Install](https://github.com/sonnypyo/agent-cost-replay#install) · [Show category changes](https://github.com/sonnypyo/agent-cost-replay/issues/1)
+[**Try the demo**](https://sonnypyo.github.io/release-rehearsal/) · [Install](https://github.com/sonnypyo/release-rehearsal#check-a-release) · [Community fix by Aflah210](https://github.com/sonnypyo/release-rehearsal/pull/2)
 
 ## [Can I Glass?](https://github.com/sonnypyo/caniglass)
 
@@ -20,11 +24,11 @@ Choose **Live captions** to find smart glasses with display and microphone APIs.
 
 [**Try the demo**](https://sonnypyo.github.io/caniglass/lab/) · [Install](https://github.com/sonnypyo/caniglass#sdk-and-mcp-server) · [Check a source or device](https://github.com/sonnypyo/caniglass/blob/main/CONTRIBUTING.md#focused-first-tasks)
 
-## [Release Rehearsal](https://github.com/sonnypyo/release-rehearsal)
+## [Agent Cost Replay](https://github.com/sonnypyo/agent-cost-replay)
 
-Would a fresh install work without a maintainer account? Inspect a real GitHub release, then switch to **Example · bad checksum** to see where the check stops.
+Keep the token counts fixed and compare two price sheets. In the Codex sample, set the alternative **Cache read** rate to 2.00 to reverse the result. Prices are illustrative.
 
-[**Try the demo**](https://sonnypyo.github.io/release-rehearsal/) · [Install](https://github.com/sonnypyo/release-rehearsal#check-a-release) · [Handle checksum filenames](https://github.com/sonnypyo/release-rehearsal/issues/1)
+[**Try the demo**](https://sonnypyo.github.io/agent-cost-replay/) · [Install](https://github.com/sonnypyo/agent-cost-replay#install) · [Show category changes](https://github.com/sonnypyo/agent-cost-replay/issues/1)
 
 ## [XR Session Lab](https://github.com/sonnypyo/xr-session-lab)
 
