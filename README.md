@@ -1,23 +1,39 @@
 # sonnypyo
 
-I build developer tools for smart glasses, browser XR and release testing.
+I build tools for checking AI agent behavior, release installs and XR sessions. Try any of these five projects in a browser without an account. [한국어](README.ko.md)
 
-[Find a device](https://sonnypyo.github.io/caniglass/lab/) · [Verify a download](https://sonnypyo.github.io/release-rehearsal/) · [Simulate a session](https://sonnypyo.github.io/xr-session-lab/)
+## [MCP Inspector Kit](https://github.com/sonnypyo/mcp-inspector-kit)
 
-## Can I Glass?
+Can a tool pass a schema check and still give the wrong answer? Choose **Wrong status** to catch a tool that accepts duplicate input.
 
-Which smart glasses expose a display and microphone to developers? Compare SDK capabilities, follow each answer to a vendor source or ask an MCP client. Hardware reports are tracked separately.
+[**Try the demo**](https://sonnypyo.github.io/mcp-inspector-kit/) · [Install](https://github.com/sonnypyo/mcp-inspector-kit#install) · [Match assertion numbers](https://github.com/sonnypyo/mcp-inspector-kit/issues/1)
 
-[Repository](https://github.com/sonnypyo/caniglass) · [Install](https://sonnypyo.github.io/caniglass/start/) · [한국어](https://sonnypyo.github.io/caniglass/start/ko.html) · [Verify a capability](https://github.com/sonnypyo/caniglass/blob/main/CONTRIBUTING.md)
+## [Agent Cost Replay](https://github.com/sonnypyo/agent-cost-replay)
 
-## Release Rehearsal
+Keep the token counts fixed and compare two price sheets. In the Codex sample, set the alternative **Cache read** rate to 2.00 to reverse the result. Prices are illustrative.
 
-Can someone install the public assets without a maintainer account? Check downloads, verify SHA-256, and opt into isolated npm and Python first runs. [See it running against Can I Glass?](https://github.com/sonnypyo/caniglass/actions/workflows/rehearse.yml)
+[**Try the demo**](https://sonnypyo.github.io/agent-cost-replay/) · [Install](https://github.com/sonnypyo/agent-cost-replay#install) · [Show category changes](https://github.com/sonnypyo/agent-cost-replay/issues/1)
 
-[Repository](https://github.com/sonnypyo/release-rehearsal) · [Install](https://github.com/sonnypyo/release-rehearsal#check-a-release) · [한국어](https://github.com/sonnypyo/release-rehearsal/blob/main/README.ko.md) · [Add a test case](https://github.com/sonnypyo/release-rehearsal/blob/main/CONTRIBUTING.md)
+## [Can I Glass?](https://github.com/sonnypyo/caniglass)
 
-## XR Session Lab
+Choose **Live captions** to find smart glasses with display and microphone APIs. Follow links to vendor documentation and see what still needs hardware testing.
 
-What happens when an old image callback arrives after a headset session ends? Reproduce the race with Playwright and compare the guarded result in a WebGL playground.
+[**Try the demo**](https://sonnypyo.github.io/caniglass/lab/) · [Install](https://github.com/sonnypyo/caniglass#sdk-and-mcp-server) · [Check a source or device](https://github.com/sonnypyo/caniglass/blob/main/CONTRIBUTING.md#focused-first-tasks)
 
-[Repository](https://github.com/sonnypyo/xr-session-lab) · [Install](https://github.com/sonnypyo/xr-session-lab#use-with-playwright) · [한국어](https://github.com/sonnypyo/xr-session-lab/blob/main/README.ko.md) · [Share a reproduction](https://github.com/sonnypyo/xr-session-lab/blob/main/CONTRIBUTING.md)
+## [Release Rehearsal](https://github.com/sonnypyo/release-rehearsal)
+
+Would a fresh install work without a maintainer account? Inspect a real GitHub release, then switch to **Example · bad checksum** to see where the check stops.
+
+[**Try the demo**](https://sonnypyo.github.io/release-rehearsal/) · [Install](https://github.com/sonnypyo/release-rehearsal#check-a-release) · [Handle checksum filenames](https://github.com/sonnypyo/release-rehearsal/issues/1)
+
+## [XR Session Lab](https://github.com/sonnypyo/xr-session-lab)
+
+A callback arrives after a new XR session starts. Compare **Reproduce bug** and **Run with guard** to see how session ownership changes the result. The views are simulated.
+
+[**Try the demo**](https://sonnypyo.github.io/xr-session-lab/) · [Install](https://github.com/sonnypyo/xr-session-lab#use-with-playwright) · [Test the WebGL fallback](https://github.com/sonnypyo/xr-session-lab/issues/1)
+
+## How they work together
+
+[Can I Glass? installation checks](https://github.com/sonnypyo/caniglass/actions/workflows/rehearse.yml) use Release Rehearsal to [install pinned assets](https://github.com/sonnypyo/caniglass/blob/main/releases/rehearsal.json) with npm and Python. A separate job runs [seven MCP cases](https://github.com/sonnypyo/caniglass/tree/main/releases/mcp) against the published server.
+
+For independent compatibility checks, I used the [Everything reference server](https://github.com/sonnypyo/mcp-inspector-kit/blob/main/examples/everything.json) and [Gemini CLI Core with synthetic events](https://github.com/sonnypyo/agent-cost-replay/blob/main/checks/gemini-core.mjs).
