@@ -4,19 +4,19 @@
 
 AI 도구의 응답과 비용, 배포 파일, XR 세션을 검증하는 도구를 만듭니다. 아래 데모는 모두 로그인 없이 실행할 수 있습니다.
 
-**처음 오셨다면** [MCP Inspector Kit](https://sonnypyo.github.io/mcp-inspector-kit/)에서 **Wrong status**를 눌러 보세요. 중복 입력을 잘못 승인한 응답을 어떤 검사가 찾아냈는지 바로 볼 수 있습니다.
+**먼저 해보기** · [공개 릴리스 검사기](https://sonnypyo.github.io/release-rehearsal/)에 GitHub 주소를 붙여 넣어 보세요. 받은 파일의 SHA-256을 브라우저에서 바로 대조할 수 있습니다.
+
+## [Release Rehearsal](https://github.com/sonnypyo/release-rehearsal)
+
+[v0.1.2 검사 화면](https://sonnypyo.github.io/release-rehearsal/#release=sonnypyo/release-rehearsal@v0.1.2)에서 공개 파일 목록을 확인하고 **Copy Markdown**으로 내 릴리스에 맞는 링크를 만들 수 있습니다. CLI는 npm과 Python 패키지를 격리된 환경에 설치하고 첫 실행을 검사합니다.
+
+[**데모 열기**](https://sonnypyo.github.io/release-rehearsal/) · [설치](https://github.com/sonnypyo/release-rehearsal#check-a-release) · [Aflah210님의 체크섬 처리 개선](https://github.com/sonnypyo/release-rehearsal/pull/2) · [한국어 안내](https://github.com/sonnypyo/release-rehearsal/blob/main/README.ko.md)
 
 ## [MCP Inspector Kit](https://github.com/sonnypyo/mcp-inspector-kit)
 
 JSON으로 기대하는 동작을 적고 저장된 응답을 검사합니다. 같은 검사 파일을 로컬 MCP 서버에도 쓸 수 있습니다.
 
 [**데모 열기**](https://sonnypyo.github.io/mcp-inspector-kit/) · [설치](https://github.com/sonnypyo/mcp-inspector-kit#install) · [검사 번호 맞추기](https://github.com/sonnypyo/mcp-inspector-kit/issues/1) · [한국어 안내](https://github.com/sonnypyo/mcp-inspector-kit/blob/main/README.ko.md)
-
-## [Release Rehearsal](https://github.com/sonnypyo/release-rehearsal)
-
-로그인 없이 설치되는지 확인합니다. 실제 배포 결과와 **Example · bad checksum**을 비교하면 체크섬이 맞지 않을 때 검사가 멈추는 지점을 볼 수 있습니다.
-
-[**데모 열기**](https://sonnypyo.github.io/release-rehearsal/) · [설치](https://github.com/sonnypyo/release-rehearsal#check-a-release) · [Aflah210님의 체크섬 처리 개선](https://github.com/sonnypyo/release-rehearsal/pull/2) · [한국어 안내](https://github.com/sonnypyo/release-rehearsal/blob/main/README.ko.md)
 
 ## [Can I Glass?](https://github.com/sonnypyo/caniglass)
 

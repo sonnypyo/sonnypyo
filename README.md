@@ -4,19 +4,19 @@
 
 I build open-source tools for testing AI agents, checking release installs and reproducing XR bugs. All five demos run in your browser without an account.
 
-**Start here** · Open [MCP Inspector Kit](https://sonnypyo.github.io/mcp-inspector-kit/) and choose **Wrong status**. See which check catches a tool that accepts a duplicate entry.
+**Try it on your own project** · Paste a public GitHub release URL into [Release Rehearsal](https://sonnypyo.github.io/release-rehearsal/). Compare a file on your device with the digest GitHub published.
+
+## [Release Rehearsal](https://github.com/sonnypyo/release-rehearsal)
+
+[Open a real release](https://sonnypyo.github.io/release-rehearsal/#release=sonnypyo/release-rehearsal@v0.1.2) to see published checksums and copy a link for your README. Maintainers can also test npm and Python installs and first runs in isolated containers.
+
+[**Try the demo**](https://sonnypyo.github.io/release-rehearsal/) · [Install](https://github.com/sonnypyo/release-rehearsal#check-a-release) · [Community fix by Aflah210](https://github.com/sonnypyo/release-rehearsal/pull/2)
 
 ## [MCP Inspector Kit](https://github.com/sonnypyo/mcp-inspector-kit)
 
 Write a JSON test case, replay a saved response, then run the same checks against a local MCP server.
 
 [**Try the demo**](https://sonnypyo.github.io/mcp-inspector-kit/) · [Install](https://github.com/sonnypyo/mcp-inspector-kit#install) · [Match assertion numbers](https://github.com/sonnypyo/mcp-inspector-kit/issues/1)
-
-## [Release Rehearsal](https://github.com/sonnypyo/release-rehearsal)
-
-Would a fresh install work without a maintainer account? Inspect a real GitHub release, then switch to **Example · bad checksum** to see where the check stops.
-
-[**Try the demo**](https://sonnypyo.github.io/release-rehearsal/) · [Install](https://github.com/sonnypyo/release-rehearsal#check-a-release) · [Community fix by Aflah210](https://github.com/sonnypyo/release-rehearsal/pull/2)
 
 ## [Can I Glass?](https://github.com/sonnypyo/caniglass)
 
